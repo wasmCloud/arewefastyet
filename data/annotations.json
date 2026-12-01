@@ -16,5 +16,11 @@
     "title": "scale_density starts spawned per core",
     "body": "Bench change, not a host change: starts now run on every host worker. starts_per_sec and cpu_ms_per_start step up from here.",
     "url": "https://github.com/wasmCloud/wasmCloud/pull/5739"
+  },
+  {
+    "sha": "8af4c97d73f2ac4bf1365022c5e9659e3c92a05d",
+    "title": "Guest fixtures built with LTO, size-optimized",
+    "body": "Guest change, not a host change: Rust fixtures now build with release LTO and opt-level \"s\", so every guest's bytes changed. Cold-start numbers step from here. First benched commit after #6077 merged (ca4e48fc2).",
+    "url": "https://github.com/wasmCloud/wasmCloud/pull/6077"
   }
 ]
